@@ -1,0 +1,361 @@
+hari,jam_mulai,durasi_jam,kapasitas_ruang,jumlah_peserta,jenis_kegiatan,status_penggunaan
+Kamis,13,3,50,19,Seminar,Rendah
+Jumat,14,2,80,13,Kuliah Teori,Rendah
+Selasa,8,2,120,88,Rapat UKM,Sedang
+Senin,7,1,60,23,Rapat UKM,Rendah
+Kamis,14,3,50,15,Rapat UKM,Rendah
+Senin,10,1,50,44,Kuliah Teori,Tinggi
+Kamis,10,2,120,79,Kuliah Teori,Sedang
+Senin,11,2,30,28,Kuliah Teori,Tinggi
+Selasa,8,2,80,54,Kuliah Teori,Sedang
+Kamis,15,2,50,37,Seminar,Sedang
+Senin,15,2,30,13,Seminar,Rendah
+Kamis,13,2,50,38,Kuliah Teori,Sedang
+Kamis,13,2,50,36,Seminar,Sedang
+Rabu,7,2,60,28,Kuliah Teori,Sedang
+Senin,9,3,50,33,Kuliah Teori,Sedang
+Selasa,16,2,40,21,Praktikum,Sedang
+Kamis,10,3,50,26,Kuliah Teori,Sedang
+Senin,14,2,80,40,Kuliah Teori,Sedang
+Senin,11,2,80,58,Kuliah Teori,Sedang
+Rabu,13,1,50,16,Kuliah Teori,Rendah
+Jumat,11,2,80,40,Ujian,Sedang
+Kamis,15,2,50,22,Kuliah Teori,Rendah
+Selasa,14,2,40,16,Praktikum,Rendah
+Kamis,7,2,80,44,Kuliah Teori,Sedang
+Rabu,7,1,60,35,Kuliah Teori,Sedang
+Rabu,8,1,40,23,Kuliah Teori,Sedang
+Senin,9,2,120,110,Kuliah Teori,Tinggi
+Senin,8,2,120,96,Rapat UKM,Tinggi
+Rabu,14,3,50,7,Praktikum,Rendah
+Selasa,16,2,40,19,Kuliah Teori,Sedang
+Kamis,7,1,120,30,Praktikum,Rendah
+Kamis,8,2,40,31,Seminar,Sedang
+Senin,13,2,120,44,Kuliah Teori,Rendah
+Selasa,9,3,80,80,Kuliah Teori,Tinggi
+Selasa,13,2,60,47,Ujian,Tinggi
+Senin,9,3,50,48,Rapat UKM,Tinggi
+Jumat,9,2,120,71,Kuliah Teori,Sedang
+Kamis,10,1,50,39,Seminar,Tinggi
+Jumat,16,1,40,6,Rapat UKM,Rendah
+Senin,10,3,60,40,Kuliah Teori,Sedang
+Kamis,9,2,120,73,Kuliah Teori,Sedang
+Senin,9,2,30,24,Kuliah Teori,Tinggi
+Kamis,14,2,60,31,Rapat UKM,Sedang
+Kamis,15,1,30,18,Ujian,Sedang
+Selasa,8,2,50,49,Ujian,Tinggi
+Jumat,11,2,30,5,Praktikum,Rendah
+Senin,14,3,50,19,Praktikum,Rendah
+Kamis,10,2,50,38,Kuliah Teori,Sedang
+Kamis,9,2,80,29,Praktikum,Rendah
+Jumat,14,2,60,31,Kuliah Teori,Sedang
+Rabu,16,2,120,32,Kuliah Teori,Rendah
+Kamis,15,1,80,35,Kuliah Teori,Rendah
+Senin,8,2,80,75,Kuliah Teori,Tinggi
+Senin,8,2,40,30,Kuliah Teori,Sedang
+Senin,8,1,40,39,Praktikum,Tinggi
+Selasa,15,2,40,9,Rapat UKM,Rendah
+Senin,11,2,40,42,Kuliah Teori,Tinggi
+Selasa,9,2,30,18,Praktikum,Sedang
+Kamis,7,3,30,22,Kuliah Teori,Sedang
+Jumat,9,3,120,53,Rapat UKM,Rendah
+Kamis,14,2,30,23,Praktikum,Sedang
+Rabu,15,2,50,22,Kuliah Teori,Rendah
+Rabu,8,2,50,48,Kuliah Teori,Tinggi
+Selasa,10,2,50,52,Kuliah Teori,Tinggi
+Jumat,15,2,50,32,Praktikum,Sedang
+Rabu,8,2,80,54,Praktikum,Sedang
+Kamis,7,2,40,17,Rapat UKM,Rendah
+Rabu,13,2,30,7,Kuliah Teori,Rendah
+Senin,16,3,120,77,Praktikum,Sedang
+Kamis,16,2,120,46,Praktikum,Rendah
+Rabu,8,2,40,16,Praktikum,Rendah
+Rabu,14,2,80,10,Praktikum,Rendah
+Jumat,15,1,30,12,Kuliah Teori,Rendah
+Selasa,16,2,80,43,Kuliah Teori,Sedang
+Kamis,13,2,40,19,Kuliah Teori,Sedang
+Senin,7,2,120,98,Kuliah Teori,Tinggi
+Rabu,16,2,120,60,Praktikum,Sedang
+Jumat,7,3,80,80,Kuliah Teori,Tinggi
+Rabu,8,2,30,31,Seminar,Tinggi
+Selasa,14,2,80,29,Praktikum,Rendah
+Selasa,11,2,120,46,Kuliah Teori,Rendah
+Jumat,14,3,40,15,Kuliah Teori,Rendah
+Senin,14,1,120,56,Kuliah Teori,Sedang
+Kamis,15,3,40,27,Seminar,Sedang
+Senin,8,2,30,11,Rapat UKM,Rendah
+Kamis,9,3,30,24,Ujian,Tinggi
+Kamis,15,1,120,89,Kuliah Teori,Sedang
+Rabu,7,2,120,71,Seminar,Sedang
+Selasa,7,3,80,52,Praktikum,Sedang
+Rabu,7,3,30,28,Seminar,Tinggi
+Senin,14,3,40,24,Praktikum,Sedang
+Rabu,15,1,60,38,Ujian,Sedang
+Rabu,11,2,80,84,Ujian,Tinggi
+Rabu,14,2,50,26,Kuliah Teori,Sedang
+Selasa,7,2,40,22,Praktikum,Sedang
+Selasa,8,2,50,30,Praktikum,Sedang
+Senin,9,2,50,31,Kuliah Teori,Sedang
+Rabu,13,2,80,65,Seminar,Tinggi
+Kamis,10,2,60,61,Praktikum,Tinggi
+Rabu,15,3,80,58,Ujian,Sedang
+Rabu,9,2,80,62,Rapat UKM,Sedang
+Kamis,15,2,30,13,Kuliah Teori,Rendah
+Selasa,7,1,80,10,Rapat UKM,Rendah
+Selasa,14,2,30,5,Kuliah Teori,Rendah
+Jumat,7,2,120,76,Kuliah Teori,Sedang
+Kamis,14,2,50,32,Kuliah Teori,Sedang
+Rabu,11,2,30,28,Rapat UKM,Tinggi
+Rabu,8,3,120,126,Kuliah Teori,Tinggi
+Selasa,9,2,30,32,Kuliah Teori,Tinggi
+Senin,9,3,40,22,Kuliah Teori,Sedang
+Selasa,8,2,50,33,Praktikum,Sedang
+Selasa,15,2,120,55,Praktikum,Sedang
+Kamis,13,2,30,19,Praktikum,Sedang
+Kamis,9,2,50,19,Rapat UKM,Rendah
+Jumat,9,3,60,25,Kuliah Teori,Rendah
+Selasa,16,2,120,79,Kuliah Teori,Sedang
+Senin,9,3,30,26,Kuliah Teori,Tinggi
+Rabu,13,2,30,22,Seminar,Sedang
+Jumat,15,2,60,35,Seminar,Sedang
+Kamis,9,2,120,63,Rapat UKM,Sedang
+Kamis,15,2,50,50,Seminar,Tinggi
+Jumat,8,2,40,27,Seminar,Sedang
+Senin,9,2,30,28,Praktikum,Tinggi
+Rabu,9,2,120,106,Rapat UKM,Tinggi
+Rabu,11,3,80,61,Rapat UKM,Sedang
+Selasa,16,1,30,13,Seminar,Rendah
+Kamis,7,2,120,53,Rapat UKM,Rendah
+Senin,7,3,60,38,Kuliah Teori,Sedang
+Kamis,11,2,30,19,Rapat UKM,Sedang
+Senin,10,2,120,69,Rapat UKM,Sedang
+Rabu,11,2,50,22,Rapat UKM,Rendah
+Senin,14,2,50,36,Rapat UKM,Sedang
+Selasa,14,1,50,9,Praktikum,Rendah
+Selasa,11,2,120,126,Kuliah Teori,Tinggi
+Senin,10,1,40,33,Praktikum,Tinggi
+Selasa,11,3,50,43,Seminar,Tinggi
+Selasa,10,2,120,106,Kuliah Teori,Tinggi
+Rabu,16,2,80,46,Seminar,Sedang
+Selasa,9,2,40,29,Rapat UKM,Sedang
+Rabu,9,2,80,73,Kuliah Teori,Tinggi
+Jumat,13,3,80,38,Ujian,Sedang
+Senin,8,1,60,55,Seminar,Tinggi
+Rabu,16,1,50,28,Ujian,Sedang
+Senin,7,1,40,21,Praktikum,Sedang
+Selasa,7,1,30,22,Kuliah Teori,Sedang
+Kamis,11,2,40,27,Kuliah Teori,Sedang
+Senin,9,3,30,24,Kuliah Teori,Tinggi
+Rabu,7,2,40,9,Rapat UKM,Rendah
+Selasa,9,2,40,25,Praktikum,Sedang
+Senin,14,3,40,13,Kuliah Teori,Rendah
+Kamis,8,1,30,18,Kuliah Teori,Sedang
+Senin,16,1,40,5,Kuliah Teori,Rendah
+Selasa,7,2,60,25,Rapat UKM,Rendah
+Kamis,11,2,60,14,Rapat UKM,Rendah
+Selasa,9,2,120,126,Praktikum,Tinggi
+Selasa,14,2,80,34,Rapat UKM,Rendah
+Senin,11,2,50,43,Kuliah Teori,Tinggi
+Selasa,10,2,30,32,Seminar,Tinggi
+Kamis,15,3,40,21,Praktikum,Sedang
+Senin,14,2,80,21,Praktikum,Rendah
+Senin,16,3,30,16,Praktikum,Sedang
+Jumat,7,2,120,63,Praktikum,Sedang
+Senin,11,2,60,41,Seminar,Sedang
+Senin,7,2,60,24,Rapat UKM,Rendah
+Rabu,8,2,60,63,Seminar,Tinggi
+Rabu,9,3,80,70,Kuliah Teori,Tinggi
+Senin,7,2,80,35,Kuliah Teori,Rendah
+Jumat,13,2,50,6,Kuliah Teori,Rendah
+Senin,14,3,40,21,Ujian,Sedang
+Rabu,15,3,80,41,Kuliah Teori,Sedang
+Kamis,13,2,80,24,Praktikum,Rendah
+Jumat,14,2,120,69,Kuliah Teori,Sedang
+Kamis,11,3,30,27,Kuliah Teori,Tinggi
+Jumat,13,2,50,24,Praktikum,Sedang
+Selasa,7,3,60,45,Praktikum,Sedang
+Selasa,10,1,50,44,Kuliah Teori,Tinggi
+Selasa,7,2,120,65,Kuliah Teori,Sedang
+Jumat,10,2,40,19,Kuliah Teori,Sedang
+Rabu,11,1,40,37,Praktikum,Tinggi
+Rabu,14,1,50,23,Kuliah Teori,Sedang
+Kamis,9,3,120,70,Ujian,Sedang
+Jumat,13,1,30,7,Kuliah Teori,Rendah
+Senin,15,2,120,51,Praktikum,Rendah
+Selasa,11,3,30,20,Praktikum,Sedang
+Selasa,15,2,50,34,Seminar,Sedang
+Senin,13,1,120,14,Rapat UKM,Rendah
+Selasa,8,2,120,108,Kuliah Teori,Tinggi
+Selasa,15,3,80,17,Rapat UKM,Rendah
+Rabu,14,2,40,14,Kuliah Teori,Rendah
+Jumat,7,2,80,42,Praktikum,Sedang
+Rabu,15,1,50,29,Kuliah Teori,Sedang
+Rabu,15,2,120,35,Praktikum,Rendah
+Selasa,15,1,30,26,Ujian,Tinggi
+Rabu,7,2,50,31,Praktikum,Sedang
+Jumat,8,2,80,51,Praktikum,Sedang
+Jumat,14,1,50,12,Kuliah Teori,Rendah
+Rabu,7,2,80,46,Kuliah Teori,Sedang
+Selasa,9,1,60,57,Ujian,Tinggi
+Senin,10,1,50,39,Kuliah Teori,Tinggi
+Selasa,8,2,120,126,Seminar,Tinggi
+Rabu,13,2,60,25,Ujian,Rendah
+Senin,7,3,80,26,Kuliah Teori,Rendah
+Jumat,14,3,80,21,Praktikum,Rendah
+Selasa,10,2,120,118,Seminar,Tinggi
+Rabu,8,2,80,84,Ujian,Tinggi
+Rabu,10,2,50,40,Kuliah Teori,Tinggi
+Senin,9,2,80,84,Seminar,Tinggi
+Selasa,15,2,40,6,Rapat UKM,Rendah
+Kamis,8,2,30,20,Kuliah Teori,Sedang
+Kamis,16,2,120,14,Praktikum,Rendah
+Jumat,13,2,60,30,Praktikum,Sedang
+Jumat,11,2,50,14,Kuliah Teori,Rendah
+Jumat,16,2,60,39,Ujian,Sedang
+Selasa,15,2,60,22,Praktikum,Rendah
+Selasa,10,3,120,91,Rapat UKM,Sedang
+Kamis,16,2,80,20,Praktikum,Rendah
+Selasa,13,2,60,35,Kuliah Teori,Sedang
+Selasa,9,3,40,23,Rapat UKM,Sedang
+Senin,7,2,50,19,Rapat UKM,Rendah
+Kamis,13,2,30,16,Ujian,Sedang
+Senin,7,2,50,50,Ujian,Tinggi
+Senin,16,2,30,16,Kuliah Teori,Sedang
+Kamis,11,3,30,16,Kuliah Teori,Sedang
+Rabu,9,2,60,53,Seminar,Tinggi
+Jumat,7,1,60,56,Seminar,Tinggi
+Selasa,9,2,50,45,Kuliah Teori,Tinggi
+Selasa,9,3,80,73,Rapat UKM,Tinggi
+Selasa,9,3,80,63,Praktikum,Tinggi
+Senin,13,1,120,68,Kuliah Teori,Sedang
+Senin,11,1,30,23,Kuliah Teori,Sedang
+Senin,10,3,60,47,Kuliah Teori,Tinggi
+Jumat,9,2,80,52,Rapat UKM,Sedang
+Selasa,11,2,80,79,Seminar,Tinggi
+Kamis,14,2,50,20,Kuliah Teori,Rendah
+Kamis,16,1,30,21,Kuliah Teori,Sedang
+Kamis,7,3,50,24,Kuliah Teori,Sedang
+Selasa,16,3,50,14,Ujian,Rendah
+Senin,13,2,40,9,Kuliah Teori,Rendah
+Rabu,14,3,60,39,Seminar,Sedang
+Senin,16,2,60,19,Kuliah Teori,Rendah
+Kamis,7,2,80,49,Kuliah Teori,Sedang
+Rabu,8,2,40,42,Seminar,Tinggi
+Senin,7,3,40,28,Praktikum,Sedang
+Jumat,7,2,50,44,Ujian,Tinggi
+Senin,11,2,60,63,Seminar,Tinggi
+Senin,10,2,40,31,Kuliah Teori,Tinggi
+Jumat,8,2,40,38,Kuliah Teori,Tinggi
+Selasa,16,2,60,13,Rapat UKM,Rendah
+Senin,14,1,30,9,Praktikum,Rendah
+Kamis,16,3,80,54,Praktikum,Sedang
+Senin,8,2,50,52,Ujian,Tinggi
+Kamis,16,3,40,22,Praktikum,Sedang
+Selasa,15,1,60,37,Kuliah Teori,Sedang
+Senin,15,2,120,49,Kuliah Teori,Rendah
+Selasa,15,3,60,42,Ujian,Sedang
+Selasa,9,2,50,43,Praktikum,Tinggi
+Rabu,10,2,40,42,Kuliah Teori,Tinggi
+Senin,11,2,80,58,Kuliah Teori,Sedang
+Kamis,11,3,40,36,Ujian,Tinggi
+Kamis,16,3,30,18,Kuliah Teori,Sedang
+Rabu,16,1,30,23,Seminar,Sedang
+Senin,10,3,80,78,Praktikum,Tinggi
+Senin,13,2,80,57,Rapat UKM,Sedang
+Rabu,7,2,40,5,Rapat UKM,Rendah
+Rabu,9,3,120,57,Rapat UKM,Sedang
+Rabu,16,2,120,73,Kuliah Teori,Sedang
+Rabu,9,3,60,63,Praktikum,Tinggi
+Selasa,8,1,50,26,Rapat UKM,Sedang
+Selasa,14,3,40,24,Kuliah Teori,Sedang
+Rabu,10,2,80,80,Seminar,Tinggi
+Rabu,8,2,30,15,Praktikum,Sedang
+Senin,13,2,40,26,Kuliah Teori,Sedang
+Selasa,9,3,80,76,Kuliah Teori,Tinggi
+Jumat,15,2,60,24,Kuliah Teori,Rendah
+Rabu,10,3,120,84,Kuliah Teori,Sedang
+Selasa,11,1,120,92,Ujian,Sedang
+Senin,9,3,30,23,Kuliah Teori,Sedang
+Jumat,15,2,60,29,Kuliah Teori,Sedang
+Jumat,9,2,40,14,Kuliah Teori,Rendah
+Senin,14,2,120,60,Rapat UKM,Sedang
+Kamis,10,1,120,60,Rapat UKM,Sedang
+Rabu,16,3,120,26,Seminar,Rendah
+Selasa,15,2,50,36,Kuliah Teori,Sedang
+Senin,13,2,80,77,Ujian,Tinggi
+Senin,9,2,30,32,Ujian,Tinggi
+Rabu,13,3,120,57,Kuliah Teori,Sedang
+Senin,16,2,30,16,Praktikum,Sedang
+Rabu,13,2,60,45,Rapat UKM,Sedang
+Jumat,13,2,120,87,Kuliah Teori,Sedang
+Selasa,13,2,120,37,Rapat UKM,Rendah
+Senin,13,2,40,34,Seminar,Tinggi
+Senin,14,2,80,43,Ujian,Sedang
+Senin,13,2,50,21,Praktikum,Rendah
+Jumat,7,2,50,31,Kuliah Teori,Sedang
+Rabu,9,2,40,42,Kuliah Teori,Tinggi
+Rabu,11,2,120,107,Kuliah Teori,Tinggi
+Rabu,14,2,80,73,Praktikum,Tinggi
+Rabu,9,2,50,43,Seminar,Tinggi
+Selasa,13,3,50,15,Praktikum,Rendah
+Selasa,11,2,40,40,Kuliah Teori,Tinggi
+Rabu,8,3,80,84,Kuliah Teori,Tinggi
+Jumat,15,2,30,13,Kuliah Teori,Rendah
+Jumat,14,2,80,38,Kuliah Teori,Sedang
+Rabu,15,2,30,15,Kuliah Teori,Sedang
+Rabu,15,1,80,45,Praktikum,Sedang
+Kamis,7,2,80,23,Rapat UKM,Rendah
+Selasa,8,2,40,17,Kuliah Teori,Rendah
+Kamis,8,2,40,26,Kuliah Teori,Sedang
+Selasa,15,2,50,29,Seminar,Sedang
+Rabu,13,3,60,14,Ujian,Rendah
+Jumat,15,2,120,64,Praktikum,Sedang
+Senin,13,2,50,28,Kuliah Teori,Sedang
+Rabu,13,1,120,76,Kuliah Teori,Sedang
+Kamis,14,3,120,64,Rapat UKM,Sedang
+Selasa,14,2,40,15,Ujian,Rendah
+Rabu,13,2,40,15,Kuliah Teori,Rendah
+Jumat,14,3,50,21,Seminar,Rendah
+Senin,9,2,80,82,Ujian,Tinggi
+Kamis,16,2,80,23,Kuliah Teori,Rendah
+Selasa,7,2,50,26,Kuliah Teori,Sedang
+Kamis,13,3,50,27,Kuliah Teori,Sedang
+Rabu,10,1,120,93,Kuliah Teori,Sedang
+Kamis,14,2,30,8,Seminar,Rendah
+Senin,8,2,40,22,Praktikum,Sedang
+Rabu,14,3,80,47,Kuliah Teori,Sedang
+Jumat,7,2,40,38,Seminar,Tinggi
+Rabu,8,2,40,36,Praktikum,Tinggi
+Kamis,8,3,120,64,Kuliah Teori,Sedang
+Selasa,9,3,30,32,Kuliah Teori,Tinggi
+Kamis,13,1,50,25,Kuliah Teori,Sedang
+Kamis,8,3,40,5,Rapat UKM,Rendah
+Senin,11,3,30,20,Kuliah Teori,Sedang
+Kamis,13,2,30,11,Ujian,Rendah
+Selasa,7,2,120,101,Seminar,Tinggi
+Kamis,13,1,40,20,Kuliah Teori,Sedang
+Rabu,11,2,60,34,Rapat UKM,Sedang
+Selasa,14,2,80,17,Praktikum,Rendah
+Kamis,11,2,120,126,Ujian,Tinggi
+Selasa,10,2,60,52,Ujian,Tinggi
+Selasa,13,2,120,40,Rapat UKM,Rendah
+Jumat,11,2,120,12,Rapat UKM,Rendah
+Rabu,9,3,60,34,Kuliah Teori,Sedang
+Kamis,9,2,60,40,Kuliah Teori,Sedang
+Jumat,14,2,30,13,Ujian,Rendah
+Kamis,11,3,40,32,Seminar,Tinggi
+Senin,11,2,60,29,Kuliah Teori,Sedang
+Senin,10,2,120,46,Praktikum,Rendah
+Rabu,7,2,50,37,Praktikum,Sedang
+Jumat,15,2,80,24,Praktikum,Rendah
+Jumat,8,3,120,83,Kuliah Teori,Sedang
+Senin,8,1,30,32,Kuliah Teori,Tinggi
+Senin,7,3,30,18,Praktikum,Sedang
+Rabu,10,2,120,65,Praktikum,Sedang
+Selasa,14,2,50,18,Kuliah Teori,Rendah
+Selasa,10,2,30,12,Rapat UKM,Rendah
+Kamis,13,1,120,73,Seminar,Sedang
+Senin,11,3,80,58,Kuliah Teori,Sedang
+Selasa,10,2,60,37,Praktikum,Sedang
+Senin,9,2,80,65,Seminar,Tinggi
+Selasa,7,1,50,19,Kuliah Teori,Rendah

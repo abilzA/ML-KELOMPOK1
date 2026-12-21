@@ -1,0 +1,201 @@
+﻿hari,jam_mulai,durasi_jam,kapasitas_ruang,jumlah_peserta,jenis_kegiatan,rasio_okupansi,persentase_okupansi,status_penggunaan
+Senin,7,2,40,30,Kuliah Teori,0.75,75.0,Sedang
+Jumat,8,2,30,13,Kuliah Teori,0.43333333333333335,43.333333333333336,Rendah
+Jumat,7,2,120,71,Praktikum,0.5916666666666667,59.166666666666664,Sedang
+Selasa,15,2,30,10,Seminar,0.3333333333333333,33.33333333333333,Rendah
+Kamis,13,2,40,22,Ujian,0.55,55.00000000000001,Sedang
+Senin,14,1,50,39,Praktikum,0.78,78.0,Tinggi
+Kamis,16,1,60,27,Kuliah Teori,0.45,45.0,Sedang
+Jumat,13,2,120,84,Kuliah Teori,0.7,70.0,Sedang
+Rabu,8,3,30,20,Kuliah Teori,0.6666666666666666,66.66666666666666,Sedang
+Rabu,9,2,40,32,Praktikum,0.8,80.0,Tinggi
+Senin,9,2,40,22,Kuliah Teori,0.55,55.00000000000001,Sedang
+Jumat,10,2,30,9,Kuliah Teori,0.3,30.0,Rendah
+Rabu,14,2,40,29,Ujian,0.725,72.5,Sedang
+Rabu,10,2,60,40,Rapat UKM,0.6666666666666666,66.66666666666666,Sedang
+Selasa,11,1,120,49,Praktikum,0.4083333333333333,40.833333333333336,Rendah
+Jumat,14,3,60,58,Kuliah Teori,0.9666666666666667,96.66666666666667,Tinggi
+Selasa,16,2,30,7,Rapat UKM,0.23333333333333334,23.333333333333332,Rendah
+Selasa,14,2,60,59,Kuliah Teori,0.9833333333333333,98.33333333333333,Tinggi
+Jumat,11,3,30,9,Praktikum,0.3,30.0,Rendah
+Jumat,11,3,50,27,Kuliah Teori,0.54,54.0,Sedang
+Kamis,7,3,120,75,Kuliah Teori,0.625,62.5,Sedang
+Selasa,16,3,120,88,Kuliah Teori,0.7333333333333333,73.33333333333333,Sedang
+Jumat,10,1,40,33,Praktikum,0.825,82.5,Tinggi
+Jumat,7,2,60,54,Kuliah Teori,0.9,90.0,Tinggi
+Rabu,10,1,80,34,Ujian,0.425,42.5,Rendah
+Kamis,8,3,80,33,Seminar,0.4125,41.25,Rendah
+Kamis,16,1,80,34,Rapat UKM,0.425,42.5,Rendah
+Selasa,16,3,120,58,Kuliah Teori,0.48333333333333334,48.333333333333336,Sedang
+Rabu,15,3,60,25,Kuliah Teori,0.4166666666666667,41.66666666666667,Rendah
+Rabu,7,2,40,9,Praktikum,0.225,22.5,Rendah
+Senin,10,1,30,6,Rapat UKM,0.2,20.0,Rendah
+Selasa,11,2,40,30,Praktikum,0.75,75.0,Sedang
+Jumat,15,2,60,21,Seminar,0.35,35.0,Rendah
+Senin,14,2,60,45,Kuliah Teori,0.75,75.0,Sedang
+Senin,7,2,50,14,Seminar,0.28,28.000000000000004,Rendah
+Selasa,10,2,40,20,Kuliah Teori,0.5,50.0,Sedang
+Selasa,8,2,80,63,Kuliah Teori,0.7875,78.75,Tinggi
+Jumat,7,3,40,23,Kuliah Teori,0.575,57.49999999999999,Sedang
+Selasa,14,3,40,40,Kuliah Teori,1.0,100.0,Tinggi
+Rabu,15,2,120,124,Ujian,1.0333333333333334,103.33333333333334,Tinggi
+Jumat,15,1,50,12,Kuliah Teori,0.24,24.0,Rendah
+Jumat,7,2,30,17,Kuliah Teori,0.5666666666666667,56.666666666666664,Sedang
+Jumat,9,1,80,33,Kuliah Teori,0.4125,41.25,Rendah
+Jumat,8,2,40,39,Kuliah Teori,0.975,97.5,Tinggi
+Jumat,10,2,30,17,Praktikum,0.5666666666666667,56.666666666666664,Sedang
+Jumat,16,2,50,37,Kuliah Teori,0.74,74.0,Sedang
+Selasa,11,2,120,66,Praktikum,0.55,55.00000000000001,Sedang
+Senin,7,2,80,25,Ujian,0.3125,31.25,Rendah
+Selasa,16,2,50,38,Rapat UKM,0.76,76.0,Sedang
+Rabu,11,1,80,55,Seminar,0.6875,68.75,Sedang
+Jumat,7,2,80,56,Kuliah Teori,0.7,70.0,Sedang
+Selasa,11,1,30,10,Seminar,0.3333333333333333,33.33333333333333,Rendah
+Rabu,10,2,40,37,Praktikum,0.925,92.5,Tinggi
+Jumat,15,2,30,16,Kuliah Teori,0.5333333333333333,53.333333333333336,Sedang
+Rabu,7,1,40,16,Praktikum,0.4,40.0,Rendah
+Kamis,16,2,80,23,Kuliah Teori,0.2875,28.749999999999996,Rendah
+Selasa,16,1,50,16,Praktikum,0.32,32.0,Rendah
+Selasa,7,2,30,8,Rapat UKM,0.26666666666666666,26.666666666666668,Rendah
+Selasa,8,2,80,39,Rapat UKM,0.4875,48.75,Sedang
+Jumat,9,3,40,36,Rapat UKM,0.9,90.0,Tinggi
+Selasa,14,1,120,105,Ujian,0.875,87.5,Tinggi
+Kamis,10,2,120,114,Kuliah Teori,0.95,95.0,Tinggi
+Kamis,10,1,60,55,Kuliah Teori,0.9166666666666666,91.66666666666666,Tinggi
+Selasa,10,1,40,20,Kuliah Teori,0.5,50.0,Sedang
+Senin,11,2,80,75,Kuliah Teori,0.9375,93.75,Tinggi
+Jumat,13,3,30,9,Rapat UKM,0.3,30.0,Rendah
+Jumat,11,1,80,60,Kuliah Teori,0.75,75.0,Sedang
+Rabu,14,2,80,72,Kuliah Teori,0.9,90.0,Tinggi
+Selasa,11,1,60,55,Kuliah Teori,0.9166666666666666,91.66666666666666,Tinggi
+Jumat,10,2,30,31,Ujian,1.0333333333333334,103.33333333333334,Tinggi
+Jumat,13,2,30,13,Seminar,0.43333333333333335,43.333333333333336,Rendah
+Rabu,14,2,120,39,Kuliah Teori,0.325,32.5,Rendah
+Kamis,14,2,40,17,Praktikum,0.425,42.5,Rendah
+Jumat,7,2,40,25,Kuliah Teori,0.625,62.5,Sedang
+Rabu,15,2,120,70,Kuliah Teori,0.5833333333333334,58.333333333333336,Sedang
+Selasa,8,2,120,64,Praktikum,0.5333333333333333,53.333333333333336,Sedang
+Selasa,11,2,40,11,Kuliah Teori,0.275,27.500000000000004,Rendah
+Kamis,8,2,120,98,Praktikum,0.8166666666666667,81.66666666666667,Tinggi
+Kamis,15,2,40,9,Praktikum,0.225,22.5,Rendah
+Senin,14,2,120,26,Praktikum,0.21666666666666667,21.666666666666668,Rendah
+Selasa,8,2,60,61,Praktikum,1.0166666666666666,101.66666666666666,Tinggi
+Jumat,13,3,60,44,Praktikum,0.7333333333333333,73.33333333333333,Sedang
+Jumat,14,3,80,27,Kuliah Teori,0.3375,33.75,Rendah
+Kamis,15,2,40,13,Rapat UKM,0.325,32.5,Rendah
+Jumat,15,2,50,37,Kuliah Teori,0.74,74.0,Sedang
+Selasa,11,2,80,27,Kuliah Teori,0.3375,33.75,Rendah
+Kamis,9,2,30,16,Kuliah Teori,0.5333333333333333,53.333333333333336,Sedang
+Kamis,14,1,60,48,Kuliah Teori,0.8,80.0,Tinggi
+Senin,14,2,50,25,Kuliah Teori,0.5,50.0,Sedang
+Kamis,16,2,80,72,Seminar,0.9,90.0,Tinggi
+Kamis,10,2,60,33,Kuliah Teori,0.55,55.00000000000001,Sedang
+Kamis,9,3,40,31,Ujian,0.775,77.5,Sedang
+Kamis,7,1,60,35,Kuliah Teori,0.5833333333333334,58.333333333333336,Sedang
+Senin,11,2,40,18,Kuliah Teori,0.45,45.0,Sedang
+Kamis,11,3,60,19,Kuliah Teori,0.31666666666666665,31.666666666666664,Rendah
+Senin,16,1,50,13,Kuliah Teori,0.26,26.0,Rendah
+Senin,7,3,40,23,Rapat UKM,0.575,57.49999999999999,Sedang
+Selasa,9,2,30,13,Praktikum,0.43333333333333335,43.333333333333336,Rendah
+Rabu,13,1,80,66,Ujian,0.825,82.5,Tinggi
+Selasa,11,1,30,22,Ujian,0.7333333333333333,73.33333333333333,Sedang
+Kamis,14,3,40,31,Kuliah Teori,0.775,77.5,Sedang
+Selasa,8,2,50,32,Rapat UKM,0.64,64.0,Sedang
+Senin,7,2,60,14,Praktikum,0.23333333333333334,23.333333333333332,Rendah
+Rabu,7,3,60,58,Kuliah Teori,0.9666666666666667,96.66666666666667,Tinggi
+Kamis,9,2,120,92,Praktikum,0.7666666666666667,76.66666666666667,Sedang
+Jumat,16,3,60,46,Kuliah Teori,0.7666666666666667,76.66666666666667,Sedang
+Rabu,13,3,30,18,Kuliah Teori,0.6,60.0,Sedang
+Kamis,14,2,60,15,Rapat UKM,0.25,25.0,Rendah
+Selasa,13,3,50,35,Kuliah Teori,0.7,70.0,Sedang
+Rabu,16,1,40,31,Kuliah Teori,0.775,77.5,Sedang
+Kamis,16,3,120,94,Kuliah Teori,0.7833333333333333,78.33333333333333,Tinggi
+Kamis,7,1,40,16,Kuliah Teori,0.4,40.0,Rendah
+Jumat,13,2,80,76,Kuliah Teori,0.95,95.0,Tinggi
+Jumat,13,2,60,23,Kuliah Teori,0.38333333333333336,38.333333333333336,Rendah
+Senin,10,2,120,99,Praktikum,0.825,82.5,Tinggi
+Selasa,10,2,60,45,Kuliah Teori,0.75,75.0,Sedang
+Jumat,11,3,40,20,Kuliah Teori,0.5,50.0,Sedang
+Rabu,7,2,40,38,Kuliah Teori,0.95,95.0,Tinggi
+Jumat,11,2,40,30,Praktikum,0.75,75.0,Sedang
+Senin,7,2,60,27,Kuliah Teori,0.45,45.0,Sedang
+Senin,11,3,60,16,Kuliah Teori,0.26666666666666666,26.666666666666668,Rendah
+Kamis,8,2,120,49,Kuliah Teori,0.4083333333333333,40.833333333333336,Rendah
+Jumat,11,1,40,31,Kuliah Teori,0.775,77.5,Sedang
+Jumat,10,3,60,37,Kuliah Teori,0.6166666666666667,61.66666666666667,Sedang
+Jumat,14,2,80,74,Kuliah Teori,0.925,92.5,Tinggi
+Senin,10,2,50,18,Praktikum,0.36,36.0,Rendah
+Selasa,16,1,30,22,Kuliah Teori,0.7333333333333333,73.33333333333333,Sedang
+Kamis,11,1,50,38,Seminar,0.76,76.0,Sedang
+Kamis,8,2,50,38,Seminar,0.76,76.0,Sedang
+Selasa,14,1,40,36,Praktikum,0.9,90.0,Tinggi
+Selasa,8,1,50,45,Praktikum,0.9,90.0,Tinggi
+Rabu,15,1,120,64,Kuliah Teori,0.5333333333333333,53.333333333333336,Sedang
+Rabu,16,2,60,16,Kuliah Teori,0.26666666666666666,26.666666666666668,Rendah
+Kamis,13,2,30,29,Kuliah Teori,0.9666666666666667,96.66666666666667,Tinggi
+Jumat,7,3,120,64,Rapat UKM,0.5333333333333333,53.333333333333336,Sedang
+Selasa,15,2,60,26,Ujian,0.43333333333333335,43.333333333333336,Rendah
+Jumat,14,2,60,37,Ujian,0.6166666666666667,61.66666666666667,Sedang
+Kamis,13,2,30,11,Rapat UKM,0.36666666666666664,36.666666666666664,Rendah
+Kamis,11,2,60,39,Seminar,0.65,65.0,Sedang
+Kamis,8,2,50,44,Kuliah Teori,0.88,88.0,Tinggi
+Jumat,7,2,80,19,Kuliah Teori,0.2375,23.75,Rendah
+Jumat,13,2,60,45,Praktikum,0.75,75.0,Sedang
+Selasa,11,2,50,38,Kuliah Teori,0.76,76.0,Sedang
+Senin,7,3,80,60,Seminar,0.75,75.0,Sedang
+Rabu,16,1,60,58,Kuliah Teori,0.9666666666666667,96.66666666666667,Tinggi
+Senin,15,3,120,57,Rapat UKM,0.475,47.5,Sedang
+Rabu,16,2,60,51,Rapat UKM,0.85,85.0,Tinggi
+Selasa,15,2,60,41,Kuliah Teori,0.6833333333333333,68.33333333333333,Sedang
+Selasa,8,2,60,53,Kuliah Teori,0.8833333333333333,88.33333333333333,Tinggi
+Rabu,7,2,50,27,Rapat UKM,0.54,54.0,Sedang
+Kamis,9,2,60,43,Kuliah Teori,0.7166666666666667,71.66666666666667,Sedang
+Jumat,14,2,50,41,Rapat UKM,0.82,82.0,Tinggi
+Selasa,14,2,60,47,Kuliah Teori,0.7833333333333333,78.33333333333333,Tinggi
+Kamis,14,3,120,82,Ujian,0.6833333333333333,68.33333333333333,Sedang
+Senin,9,2,80,28,Kuliah Teori,0.35,35.0,Rendah
+Kamis,8,2,60,24,Kuliah Teori,0.4,40.0,Rendah
+Selasa,8,2,50,41,Kuliah Teori,0.82,82.0,Tinggi
+Senin,13,3,80,37,Kuliah Teori,0.4625,46.25,Sedang
+Kamis,16,1,30,22,Kuliah Teori,0.7333333333333333,73.33333333333333,Sedang
+Rabu,10,2,60,56,Ujian,0.9333333333333333,93.33333333333333,Tinggi
+Senin,15,1,50,15,Ujian,0.3,30.0,Rendah
+Senin,11,2,60,36,Kuliah Teori,0.6,60.0,Sedang
+Jumat,9,1,30,16,Praktikum,0.5333333333333333,53.333333333333336,Sedang
+Selasa,15,3,40,29,Kuliah Teori,0.725,72.5,Sedang
+Kamis,11,2,60,48,Ujian,0.8,80.0,Tinggi
+Selasa,8,2,50,29,Ujian,0.58,57.99999999999999,Sedang
+Kamis,11,2,50,26,Kuliah Teori,0.52,52.0,Sedang
+Kamis,8,2,80,42,Kuliah Teori,0.525,52.5,Sedang
+Rabu,7,3,120,31,Kuliah Teori,0.25833333333333336,25.833333333333336,Rendah
+Senin,15,3,50,20,Seminar,0.4,40.0,Rendah
+Rabu,10,2,80,69,Kuliah Teori,0.8625,86.25,Tinggi
+Selasa,8,3,120,109,Kuliah Teori,0.9083333333333333,90.83333333333333,Tinggi
+Senin,13,2,30,15,Ujian,0.5,50.0,Sedang
+Kamis,9,2,80,36,Rapat UKM,0.45,45.0,Sedang
+Jumat,11,3,50,49,Ujian,0.98,98.0,Tinggi
+Rabu,13,3,60,25,Ujian,0.4166666666666667,41.66666666666667,Rendah
+Selasa,14,3,80,67,Kuliah Teori,0.8375,83.75,Tinggi
+Senin,11,2,60,46,Kuliah Teori,0.7666666666666667,76.66666666666667,Sedang
+Rabu,14,3,50,21,Kuliah Teori,0.42,42.0,Rendah
+Senin,16,2,80,20,Kuliah Teori,0.25,25.0,Rendah
+Kamis,11,2,30,28,Kuliah Teori,0.9333333333333333,93.33333333333333,Tinggi
+Rabu,15,1,40,8,Rapat UKM,0.2,20.0,Rendah
+Kamis,13,2,120,74,Praktikum,0.6166666666666667,61.66666666666667,Sedang
+Jumat,9,3,120,79,Kuliah Teori,0.6583333333333333,65.83333333333333,Sedang
+Kamis,11,1,50,28,Kuliah Teori,0.56,56.00000000000001,Sedang
+Selasa,13,1,120,109,Kuliah Teori,0.9083333333333333,90.83333333333333,Tinggi
+Rabu,7,2,40,40,Ujian,1.0,100.0,Tinggi
+Kamis,8,2,120,121,Praktikum,1.0083333333333333,100.83333333333333,Tinggi
+Senin,13,2,40,14,Seminar,0.35,35.0,Rendah
+Jumat,10,2,40,15,Kuliah Teori,0.375,37.5,Rendah
+Jumat,7,2,40,27,Ujian,0.675,67.5,Sedang
+Selasa,8,2,30,17,Kuliah Teori,0.5666666666666667,56.666666666666664,Sedang
+Selasa,13,1,50,39,Kuliah Teori,0.78,78.0,Tinggi
+Jumat,8,2,60,32,Kuliah Teori,0.5333333333333333,53.333333333333336,Sedang
+Jumat,8,2,40,15,Ujian,0.375,37.5,Rendah
+Jumat,11,2,30,17,Kuliah Teori,0.5666666666666667,56.666666666666664,Sedang
+Kamis,14,2,60,34,Seminar,0.5666666666666667,56.666666666666664,Sedang
+Senin,13,2,30,20,Kuliah Teori,0.6666666666666666,66.66666666666666,Sedang
+Jumat,16,2,60,39,Ujian,0.65,65.0,Sedang
+Kamis,16,2,30,9,Seminar,0.3,30.0,Rendah
